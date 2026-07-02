@@ -2,5 +2,5 @@
 package main
 import "fmt"
 func main(){
-	fmt.Println("Hello world Python")
+	fmt.Println("Hello world go")
 }
